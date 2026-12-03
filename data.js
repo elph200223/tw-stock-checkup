@@ -1,6 +1,6 @@
 window.STOCK_DATA = {
   "meta": {
-    "fetched_at": "2026-12-03 16:33",
+    "fetched_at": "2026-12-04 06:23",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
@@ -24,9 +24,9 @@ window.STOCK_DATA = {
       "price_date": "2026-12-03",
       "price_change": 5.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 2310.0,
-      "daily_date": "2026-12-02",
-      "price_verify": null,
+      "daily_close": 2315.0,
+      "daily_date": "2026-12-03",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -384,9 +384,9 @@ window.STOCK_DATA = {
       "price_date": "2026-12-03",
       "price_change": 110.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1125.0,
-      "daily_date": "2026-12-02",
-      "price_verify": null,
+      "daily_close": 1235.0,
+      "daily_date": "2026-12-03",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -744,9 +744,9 @@ window.STOCK_DATA = {
       "price_date": "2026-12-03",
       "price_change": 17.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 408.0,
-      "daily_date": "2026-12-02",
-      "price_verify": null,
+      "daily_close": 425.0,
+      "daily_date": "2026-12-03",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1104,9 +1104,9 @@ window.STOCK_DATA = {
       "price_date": "2026-12-03",
       "price_change": 120.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1220.0,
-      "daily_date": "2026-12-02",
-      "price_verify": null,
+      "daily_close": 1340.0,
+      "daily_date": "2026-12-03",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1464,9 +1464,9 @@ window.STOCK_DATA = {
       "price_date": "2026-12-03",
       "price_change": 23.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 231.5,
-      "daily_date": "2026-12-02",
-      "price_verify": null,
+      "daily_close": 254.5,
+      "daily_date": "2026-12-03",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
