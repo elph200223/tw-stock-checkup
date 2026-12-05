@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-04 23:34",
+    "fetched_at": "2026-12-05 12:48",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
@@ -24,9 +24,9 @@
       "price_date": "2026-12-04",
       "price_change": -55.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 2315.0,
-      "daily_date": "2026-12-03",
-      "price_verify": null,
+      "daily_close": 2260.0,
+      "daily_date": "2026-12-04",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -384,9 +384,9 @@
       "price_date": "2026-12-04",
       "price_change": -35.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1235.0,
-      "daily_date": "2026-12-03",
-      "price_verify": null,
+      "daily_close": 1200.0,
+      "daily_date": "2026-12-04",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -744,9 +744,9 @@
       "price_date": "2026-12-04",
       "price_change": -18.5,
       "price_source": "證交所即時 MIS",
-      "daily_close": 425.0,
-      "daily_date": "2026-12-03",
-      "price_verify": null,
+      "daily_close": 406.5,
+      "daily_date": "2026-12-04",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1104,9 +1104,9 @@
       "price_date": "2026-12-04",
       "price_change": -35.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1340.0,
-      "daily_date": "2026-12-03",
-      "price_verify": null,
+      "daily_close": 1305.0,
+      "daily_date": "2026-12-04",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1464,9 +1464,9 @@
       "price_date": "2026-12-04",
       "price_change": -14.5,
       "price_source": "證交所即時 MIS",
-      "daily_close": 254.5,
-      "daily_date": "2026-12-03",
-      "price_verify": null,
+      "daily_close": 240.0,
+      "daily_date": "2026-12-04",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
