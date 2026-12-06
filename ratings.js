@@ -1,5 +1,5 @@
 window.RATINGS = {
-  "updated": "2026-12-06 00:03",
+  "updated": "2026-12-06 12:24",
   "weights": {
     "體質": 0.4,
     "估值": 0.3,
@@ -427,7 +427,7 @@ window.RATINGS = {
       },
       "blockers": [],
       "verify_summary": {
-        "price": "verified",
+        "price": "official_single",
         "eps": "minor_diff",
         "bvps": "verified",
         "pb": "verified",
@@ -1075,7 +1075,7 @@ window.RATINGS = {
       },
       "blockers": [],
       "verify_summary": {
-        "price": "verified",
+        "price": "official_single",
         "eps": "minor_diff",
         "bvps": "verified",
         "pb": "verified",
