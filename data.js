@@ -1,13 +1,11 @@
 window.STOCK_DATA = {
   "meta": {
-    "fetched_at": "2026-12-10 19:38",
+    "fetched_at": "2026-12-11 07:41",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
     },
-    "errors": [
-      "tpex_rev: HTTP Error 522: <none>"
-    ],
+    "errors": [],
     "note": "資料為官方一手來源,經合理性與交叉驗證;有 flags 者請人工確認。"
   },
   "stocks": {
@@ -24,10 +22,10 @@ window.STOCK_DATA = {
       "rev_source": "上市 TWSE",
       "price": 2110.0,
       "price_date": "2026-12-10",
-      "price_change": -5.0,
-      "price_source": "證交所即時 MIS",
-      "daily_close": 2120.0,
-      "daily_date": "2026-12-09",
+      "price_change": "0.0000",
+      "price_source": "上市 TWSE 每日收盤",
+      "daily_close": 2110.0,
+      "daily_date": "2026-12-10",
       "price_verify": null,
       "flags": [],
       "price_history": [
@@ -329,7 +327,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 2110.0,
-          "change": -5.0
+          "change": "0.0000"
         }
       ],
       "rev_history": [
@@ -384,10 +382,10 @@ window.STOCK_DATA = {
       "rev_source": "上市 TWSE",
       "price": 1045.0,
       "price_date": "2026-12-10",
-      "price_change": 5.0,
-      "price_source": "證交所即時 MIS",
-      "daily_close": 1040.0,
-      "daily_date": "2026-12-09",
+      "price_change": "5.0000",
+      "price_source": "上市 TWSE 每日收盤",
+      "daily_close": 1045.0,
+      "daily_date": "2026-12-10",
       "price_verify": null,
       "flags": [],
       "price_history": [
@@ -689,7 +687,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 1045.0,
-          "change": 5.0
+          "change": "5.0000"
         }
       ],
       "rev_history": [
@@ -744,10 +742,10 @@ window.STOCK_DATA = {
       "rev_source": "上市 TWSE",
       "price": 344.0,
       "price_date": "2026-12-10",
-      "price_change": -10.5,
-      "price_source": "證交所即時 MIS",
-      "daily_close": 354.5,
-      "daily_date": "2026-12-09",
+      "price_change": "-10.5000",
+      "price_source": "上市 TWSE 每日收盤",
+      "daily_close": 344.0,
+      "daily_date": "2026-12-10",
       "price_verify": null,
       "flags": [],
       "price_history": [
@@ -1049,7 +1047,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 344.0,
-          "change": -10.5
+          "change": "-10.5000"
         }
       ],
       "rev_history": [
@@ -1104,10 +1102,10 @@ window.STOCK_DATA = {
       "rev_source": "上市 TWSE",
       "price": 1290.0,
       "price_date": "2026-12-10",
-      "price_change": 70.0,
-      "price_source": "證交所即時 MIS",
-      "daily_close": 1220.0,
-      "daily_date": "2026-12-09",
+      "price_change": "70.0000",
+      "price_source": "上市 TWSE 每日收盤",
+      "daily_close": 1290.0,
+      "daily_date": "2026-12-10",
       "price_verify": null,
       "flags": [],
       "price_history": [
@@ -1409,7 +1407,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 1290.0,
-          "change": 70.0
+          "change": "70.0000"
         }
       ],
       "rev_history": [
@@ -1464,10 +1462,10 @@ window.STOCK_DATA = {
       "rev_source": "上市 TWSE",
       "price": 227.0,
       "price_date": "2026-12-10",
-      "price_change": 6.5,
-      "price_source": "證交所即時 MIS",
-      "daily_close": 220.5,
-      "daily_date": "2026-12-09",
+      "price_change": "6.5000",
+      "price_source": "上市 TWSE 每日收盤",
+      "daily_close": 227.0,
+      "daily_date": "2026-12-10",
       "price_verify": null,
       "flags": [],
       "price_history": [
@@ -1769,7 +1767,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 227.0,
-          "change": 6.5
+          "change": "6.5000"
         }
       ],
       "rev_history": [
@@ -1816,22 +1814,20 @@ window.STOCK_DATA = {
       "name": "聯亞",
       "market": "TPEx",
       "tag": "",
-      "month": null,
-      "rev": null,
-      "rev_last_year": null,
-      "yoy": null,
-      "mom": null,
-      "rev_source": null,
+      "month": "2026-10",
+      "rev": 570.114,
+      "rev_last_year": 201.479,
+      "yoy": 182.96447768750093,
+      "mom": 5.480562154481472,
+      "rev_source": "上櫃 TPEx",
       "price": 1690.0,
       "price_date": "2026-12-10",
-      "price_change": -5.0,
-      "price_source": "證交所即時 MIS",
+      "price_change": "-5.00",
+      "price_source": "上櫃 TPEx 每日收盤",
       "daily_close": 1690.0,
       "daily_date": "2026-12-10",
-      "price_verify": "verified",
-      "flags": [
-        "無當月營收"
-      ],
+      "price_verify": null,
+      "flags": [],
       "price_history": [
         {
           "date": "2026-09-14",
@@ -2131,7 +2127,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 1690.0,
-          "change": -5.0
+          "change": "-5.00"
         }
       ],
       "rev_history": [
@@ -2178,22 +2174,20 @@ window.STOCK_DATA = {
       "name": "上詮",
       "market": "TPEx",
       "tag": "",
-      "month": null,
-      "rev": null,
-      "rev_last_year": null,
-      "yoy": null,
-      "mom": null,
-      "rev_source": null,
+      "month": "2026-10",
+      "rev": 228.769,
+      "rev_last_year": 134.292,
+      "yoy": 70.35191969737586,
+      "mom": 2.0119773295816854,
+      "rev_source": "上櫃 TPEx",
       "price": 270.5,
       "price_date": "2026-12-10",
-      "price_change": -4.0,
-      "price_source": "證交所即時 MIS",
+      "price_change": "-4.00",
+      "price_source": "上櫃 TPEx 每日收盤",
       "daily_close": 270.5,
       "daily_date": "2026-12-10",
-      "price_verify": "verified",
-      "flags": [
-        "無當月營收"
-      ],
+      "price_verify": null,
+      "flags": [],
       "price_history": [
         {
           "date": "2026-09-14",
@@ -2493,7 +2487,7 @@ window.STOCK_DATA = {
         {
           "date": "2026-12-10",
           "price": 270.5,
-          "change": -4.0
+          "change": "-4.00"
         }
       ],
       "rev_history": [
