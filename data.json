@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-11 20:23",
+    "fetched_at": "2026-12-12 08:01",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
@@ -14,19 +14,19 @@
       "name": "台積電",
       "market": "TWSE",
       "tag": "溫度計",
-      "month": "2026-10",
-      "rev": 586890.319,
-      "rev_last_year": 367473.051,
-      "yoy": 59.709757600700904,
-      "mom": 14.658949962741477,
+      "month": "2026-11",
+      "rev": 561906.541,
+      "rev_last_year": 343613.802,
+      "yoy": 63.52851303685409,
+      "mom": -4.256975654764549,
       "rev_source": "上市 TWSE",
       "price": 2010.0,
       "price_date": "2026-12-11",
       "price_change": -100.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 2110.0,
-      "daily_date": "2026-12-10",
-      "price_verify": null,
+      "daily_close": 2010.0,
+      "daily_date": "2026-12-11",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -366,6 +366,12 @@
           "rev": 586890.319,
           "yoy": 59.709757600700904,
           "mom": 14.658949962741477
+        },
+        {
+          "month": "2026-11",
+          "rev": 561906.541,
+          "yoy": 63.52851303685409,
+          "mom": -4.256975654764549
         }
       ]
     },
@@ -374,19 +380,19 @@
       "name": "台達電",
       "market": "TWSE",
       "tag": "",
-      "month": "2026-10",
-      "rev": 74666.163,
-      "rev_last_year": 57383.55,
-      "yoy": 30.11771317738272,
-      "mom": 14.169207827887169,
+      "month": "2026-11",
+      "rev": 71958.955,
+      "rev_last_year": 50543.404,
+      "yoy": 42.370614769040884,
+      "mom": -3.6257494576224576,
       "rev_source": "上市 TWSE",
       "price": 955.0,
       "price_date": "2026-12-11",
       "price_change": -90.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1045.0,
-      "daily_date": "2026-12-10",
-      "price_verify": null,
+      "daily_close": 955.0,
+      "daily_date": "2026-12-11",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -726,6 +732,12 @@
           "rev": 74666.163,
           "yoy": 30.11771317738272,
           "mom": 14.169207827887169
+        },
+        {
+          "month": "2026-11",
+          "rev": 71958.955,
+          "yoy": 42.370614769040884,
+          "mom": -3.6257494576224576
         }
       ]
     },
@@ -734,19 +746,19 @@
       "name": "臻鼎",
       "market": "TWSE",
       "tag": "",
-      "month": "2026-10",
-      "rev": 27197.086,
-      "rev_last_year": 19428.012,
-      "yoy": 39.98903233125448,
-      "mom": 3.184293576806572,
+      "month": "2026-11",
+      "rev": 25745.025,
+      "rev_last_year": 18120.795,
+      "yoy": 42.07447852039604,
+      "mom": -5.339031541835033,
       "rev_source": "上市 TWSE",
       "price": 310.0,
       "price_date": "2026-12-11",
       "price_change": -34.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 344.0,
-      "daily_date": "2026-12-10",
-      "price_verify": null,
+      "daily_close": 310.0,
+      "daily_date": "2026-12-11",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1086,6 +1098,12 @@
           "rev": 27197.086,
           "yoy": 39.98903233125448,
           "mom": 3.184293576806572
+        },
+        {
+          "month": "2026-11",
+          "rev": 25745.025,
+          "yoy": 42.07447852039604,
+          "mom": -5.339031541835033
         }
       ]
     },
@@ -1094,19 +1112,19 @@
       "name": "高力",
       "market": "TWSE",
       "tag": "",
-      "month": "2026-10",
-      "rev": 1516.07,
-      "rev_last_year": 673.208,
-      "yoy": 125.20082946132547,
-      "mom": -6.190172698640563,
+      "month": "2026-11",
+      "rev": 1766.161,
+      "rev_last_year": 682.097,
+      "yoy": 158.9310611247374,
+      "mom": 16.496006121089394,
       "rev_source": "上市 TWSE",
       "price": 1215.0,
       "price_date": "2026-12-11",
       "price_change": -75.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": 1290.0,
-      "daily_date": "2026-12-10",
-      "price_verify": null,
+      "daily_close": 1215.0,
+      "daily_date": "2026-12-11",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1446,6 +1464,12 @@
           "rev": 1516.07,
           "yoy": 125.20082946132547,
           "mom": -6.190172698640563
+        },
+        {
+          "month": "2026-11",
+          "rev": 1766.161,
+          "yoy": 158.9310611247374,
+          "mom": 16.496006121089394
         }
       ]
     },
@@ -1454,19 +1478,19 @@
       "name": "訊芯",
       "market": "TWSE",
       "tag": "",
-      "month": "2026-10",
-      "rev": 798.975,
-      "rev_last_year": 722.915,
-      "yoy": 10.521292268108976,
-      "mom": 11.477521019541966,
+      "month": "2026-11",
+      "rev": 971.784,
+      "rev_last_year": 676.677,
+      "yoy": 43.61120593724923,
+      "mom": 21.628836947338776,
       "rev_source": "上市 TWSE",
       "price": 204.5,
       "price_date": "2026-12-11",
       "price_change": -22.5,
       "price_source": "證交所即時 MIS",
-      "daily_close": 227.0,
-      "daily_date": "2026-12-10",
-      "price_verify": null,
+      "daily_close": 204.5,
+      "daily_date": "2026-12-11",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -1806,6 +1830,12 @@
           "rev": 798.975,
           "yoy": 10.521292268108976,
           "mom": 11.477521019541966
+        },
+        {
+          "month": "2026-11",
+          "rev": 971.784,
+          "yoy": 43.61120593724923,
+          "mom": 21.628836947338776
         }
       ]
     },
