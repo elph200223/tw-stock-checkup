@@ -1,13 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-16 18:21",
+    "fetched_at": "2026-12-17 01:42",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
     },
-    "errors": [
-      "tpex_price: The read operation timed out"
-    ],
+    "errors": [],
     "note": "資料為官方一手來源,經合理性與交叉驗證;有 flags 者請人工確認。"
   },
   "stocks": {
@@ -1856,9 +1854,9 @@
       "price_date": "2026-12-16",
       "price_change": 55.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": null,
-      "daily_date": null,
-      "price_verify": null,
+      "daily_close": 1420.0,
+      "daily_date": "2026-12-16",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
@@ -2222,9 +2220,9 @@
       "price_date": "2026-12-16",
       "price_change": 10.0,
       "price_source": "證交所即時 MIS",
-      "daily_close": null,
-      "daily_date": null,
-      "price_verify": null,
+      "daily_close": 224.5,
+      "daily_date": "2026-12-16",
+      "price_verify": "verified",
       "flags": [],
       "price_history": [
         {
