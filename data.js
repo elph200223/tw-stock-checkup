@@ -1,13 +1,11 @@
 window.STOCK_DATA = {
   "meta": {
-    "fetched_at": "2027-01-01 12:10",
+    "fetched_at": "2027-01-01 23:30",
     "sources": {
       "上市": "TWSE OpenAPI (openapi.twse.com.tw)",
       "上櫃": "櫃買中心 TPEx OpenAPI (tpex.org.tw)"
     },
-    "errors": [
-      "tpex_rev: HTTP Error 525: <none>"
-    ],
+    "errors": [],
     "note": "資料為官方一手來源,經合理性與交叉驗證;有 flags 者請人工確認。"
   },
   "stocks": {
@@ -1846,12 +1844,12 @@ window.STOCK_DATA = {
       "name": "聯亞",
       "market": "TPEx",
       "tag": "",
-      "month": null,
-      "rev": null,
-      "rev_last_year": null,
-      "yoy": null,
-      "mom": null,
-      "rev_source": null,
+      "month": "2026-11",
+      "rev": 635.968,
+      "rev_last_year": 210.28,
+      "yoy": 202.4386532242724,
+      "mom": 11.551023128707591,
+      "rev_source": "上櫃 TPEx",
       "price": 1370.0,
       "price_date": "2026-12-31",
       "price_change": -30.0,
@@ -1859,9 +1857,7 @@ window.STOCK_DATA = {
       "daily_close": 1370.0,
       "daily_date": "2026-12-31",
       "price_verify": "verified",
-      "flags": [
-        "無當月營收"
-      ],
+      "flags": [],
       "price_history": [
         {
           "date": "2026-10-06",
@@ -2214,12 +2210,12 @@ window.STOCK_DATA = {
       "name": "上詮",
       "market": "TPEx",
       "tag": "",
-      "month": null,
-      "rev": null,
-      "rev_last_year": null,
-      "yoy": null,
-      "mom": null,
-      "rev_source": null,
+      "month": "2026-11",
+      "rev": 214.443,
+      "rev_last_year": 125.44,
+      "yoy": 70.95264668367346,
+      "mom": -6.262212100415703,
+      "rev_source": "上櫃 TPEx",
       "price": 251.0,
       "price_date": "2026-12-31",
       "price_change": -17.0,
@@ -2227,9 +2223,7 @@ window.STOCK_DATA = {
       "daily_close": 251.0,
       "daily_date": "2026-12-31",
       "price_verify": "verified",
-      "flags": [
-        "無當月營收"
-      ],
+      "flags": [],
       "price_history": [
         {
           "date": "2026-10-06",
